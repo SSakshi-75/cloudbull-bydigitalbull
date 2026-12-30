@@ -1,0 +1,77 @@
+/* ==========================================================================
+   CLOUD BULL BY DIGITAL BULL - LIGHT THEME INNER PAGES
+   ========================================================================== */
+
+.cb-page-hero {
+  padding: 152px 0 70px;
+  background: radial-gradient(circle at 20% 20%, rgba(255, 98, 0, 0.16) 0%, transparent 48%),
+              linear-gradient(135deg, #E3EFFB 0%, #FFF9F5 100%);
+  border-bottom: 1px solid rgba(232, 84, 0, 0.18);
+  position: relative;
+}
+
+.cb-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+}
+
+.cb-breadcrumb a {
+  color: var(--electric-blue);
+  font-weight: 600;
+}
+
+.cb-breadcrumb a:hover {
+  color: var(--cyan-strong);
+}
+
+.cb-page-hero-title {
+  font-size: clamp(1.9rem, 3.8vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: var(--text-primary);
+}
+
+.cb-page-hero-desc {
+  font-size: 1.06rem;
+  color: var(--text-secondary);
+  max-width: 760px;
+  margin-bottom: 26px;
+}
+
+.cb-intro-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 38px;
+  align-items: center;
+}
+
+.cb-visual-panel {
+  background: #FFFFFF;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-cyan);
+}
+
+.cb-legal-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cb-legal-content h2 {
+  font-size: 1.4rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: var(--electric-blue);
+}
+
+.cb-legal-content p,
+.cb-legal-content li {
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}

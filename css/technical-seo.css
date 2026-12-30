@@ -1,0 +1,941 @@
+/* ==========================================================================
+   CLOUD BULL BY DIGITAL BULL - TECHNICAL SEO SERVICE PAGE
+   Developer Console + Technical Architecture Visual Theme
+   Deep navy (#071120) & white canvas, subtle blueprint grid,
+   CloudBull gold (#D4A13A) & electric blue (#E85400 / #FF6200) accents.
+   Scoped with .tseo-* prefix so no other page is affected.
+   ========================================================================== */
+
+:root {
+  --t-navy: #071120;
+  --t-navy-2: #0C1E38;
+  --t-blue: #E85400;
+  --t-cyan: #FF6200;
+  --t-gold: #D4A13A;
+  --t-emerald: #10B981;
+  --t-danger: #EF4444;
+  --t-border: #D8E4F0;
+  --t-mono: Consolas, 'Cascadia Mono', 'Courier New', monospace;
+}
+
+/* Scroll Reveal */
+.tseo-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tseo-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tseo-reveal { opacity: 1; transform: none; transition: none; }
+}
+
+.tseo-mono {
+  font-family: var(--t-mono);
+}
+
+.tseo-sec {
+  padding: 86px 0;
+  background: #FFFFFF;
+}
+
+.tseo-sec-grid {
+  background-color: #F6F9FD;
+  background-image:
+    linear-gradient(rgba(232, 84, 0, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 84, 0, 0.055) 1px, transparent 1px);
+  background-size: 32px 32px;
+  border-top: 1px solid #E4EDF7;
+  border-bottom: 1px solid #E4EDF7;
+}
+
+.tseo-sec-dark {
+  background-color: var(--t-navy);
+  background-image:
+    linear-gradient(rgba(255, 98, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 98, 0, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+  color: #FFFFFF;
+}
+
+.tseo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--t-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--t-blue);
+  margin-bottom: 12px;
+}
+
+.tseo-sec-dark .tseo-kicker {
+  color: var(--t-gold);
+}
+
+.tseo-h2 {
+  font-size: clamp(1.85rem, 3.1vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.18;
+  color: var(--t-navy);
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+
+.tseo-sec-dark .tseo-h2 { color: #FFFFFF; }
+
+.tseo-lead {
+  font-size: 1rem;
+  line-height: 1.66;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.tseo-sec-dark .tseo-lead { color: #C2D5EB; }
+
+.tseo-head {
+  max-width: 740px;
+  margin-bottom: 44px;
+}
+
+.tseo-head.is-center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 1. HERO - ASYMMETRIC SPLIT + ARCHITECTURE CONSOLE */
+.tseo-hero {
+  position: relative;
+  padding: 146px 0 84px;
+  background-color: var(--t-navy);
+  background-image:
+    radial-gradient(circle at 80% 30%, rgba(255, 98, 0, 0.14) 0%, transparent 45%),
+    linear-gradient(rgba(255, 98, 0, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 98, 0, 0.045) 1px, transparent 1px);
+  background-size: auto, 38px 38px, 38px 38px;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.tseo-hero .cb-breadcrumb {
+  color: #9EB6D2;
+}
+
+.tseo-hero .cb-breadcrumb a {
+  color: #FFA15C;
+}
+
+.tseo-hero-grid {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.tseo-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 6px;
+  background: rgba(212, 161, 58, 0.14);
+  border: 1px solid rgba(212, 161, 58, 0.45);
+  color: #F4CE72;
+  font-family: var(--t-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.tseo-hero-h1 {
+  font-size: clamp(2.15rem, 4.1vw, 3.45rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #FFFFFF;
+  margin: 0 0 18px;
+  letter-spacing: -0.025em;
+}
+
+.tseo-hero-h1 span {
+  color: var(--t-cyan);
+}
+
+.tseo-hero-desc {
+  font-size: 1.04rem;
+  line-height: 1.68;
+  color: #C5D8EC;
+  max-width: 530px;
+  margin: 0 0 28px;
+}
+
+.tseo-hero-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.tseo-btn-gold {
+  background: var(--t-gold);
+  color: var(--t-navy);
+  font-weight: 700;
+  box-shadow: 0 10px 26px rgba(212, 161, 58, 0.28);
+}
+
+.tseo-btn-gold:hover {
+  background: #E7BA54;
+  color: var(--t-navy);
+  transform: translateY(-2px);
+}
+
+.tseo-btn-ghost {
+  background: rgba(255, 255, 255, 0.07);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.tseo-btn-ghost:hover {
+  background: rgba(255, 98, 0, 0.14);
+  border-color: var(--t-cyan);
+  color: #FFFFFF;
+}
+
+/* Hero Right: Developer Console Node Architecture */
+.tseo-console {
+  background: #0B192E;
+  border: 1px solid rgba(255, 161, 92, 0.25);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.42);
+}
+
+.tseo-console-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 16px;
+  background: #081324;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--t-mono);
+  font-size: 0.72rem;
+  color: #9BB4CE;
+}
+
+.tseo-console-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.tseo-console-dots i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: block;
+}
+
+.tseo-console-dots i:first-child { background: #F87171; }
+.tseo-console-dots i:nth-child(2) { background: var(--t-gold); }
+.tseo-console-dots i:nth-child(3) { background: var(--t-emerald); }
+
+.tseo-console-body {
+  padding: 20px;
+}
+
+.tseo-arch-map {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  position: relative;
+}
+
+.tseo-node {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 161, 92, 0.22);
+  border-radius: 10px;
+  padding: 12px 11px;
+  font-size: 0.74rem;
+}
+
+.tseo-node.is-core {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(232, 84, 0, 0.16);
+  border-color: var(--t-cyan);
+}
+
+.tseo-node-label {
+  display: block;
+  font-family: var(--t-mono);
+  font-size: 0.62rem;
+  color: #8FC8EA;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.tseo-node strong {
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  display: block;
+}
+
+.tseo-status-ok {
+  font-family: var(--t-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: #34D399;
+  background: rgba(16, 185, 129, 0.16);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.tseo-status-warn {
+  font-family: var(--t-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: #F6D277;
+  background: rgba(212, 161, 58, 0.18);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.tseo-flow-connectors {
+  display: flex;
+  justify-content: space-around;
+  color: var(--t-cyan);
+  font-size: 0.85rem;
+  padding: 6px 0;
+  opacity: 0.8;
+}
+
+.tseo-console-log {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #060E1A;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--t-mono);
+  font-size: 0.68rem;
+  color: #93D8FA;
+  line-height: 1.65;
+}
+
+.tseo-console-log span { color: #34D399; }
+.tseo-console-log b { color: #F4CE72; font-weight: 600; }
+
+/* 2. WHAT IS TECHNICAL SEO - 4 CORE PILLARS */
+.tseo-intro-row {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.tseo-pillars-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border: 1px solid var(--t-border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.tseo-pillar-cell {
+  padding: 24px 22px;
+  border-right: 1px solid var(--t-border);
+}
+
+.tseo-pillar-cell:last-child { border-right: none; }
+
+.tseo-pillar-cell code {
+  display: inline-block;
+  font-family: var(--t-mono);
+  font-size: 0.7rem;
+  color: var(--t-blue);
+  background: #EAF5FC;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.tseo-pillar-cell h3 {
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--t-navy);
+  margin: 0 0 6px;
+}
+
+.tseo-pillar-cell p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* 3. COMPLETE COVERAGE (A-I) - ALTERNATING ENGINEERING MODULES */
+.tseo-modules {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.tseo-mod {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background: #FFFFFF;
+  border: 1px solid var(--t-border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tseo-mod:hover {
+  border-color: rgba(232, 84, 0, 0.48);
+  box-shadow: 0 12px 28px rgba(7, 17, 32, 0.06);
+}
+
+.tseo-mod-head {
+  background: #F3F8FD;
+  border-right: 1px solid var(--t-border);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tseo-mod-head.is-dark {
+  background: var(--t-navy);
+  border-right-color: var(--t-navy);
+  color: #FFFFFF;
+}
+
+.tseo-mod-head.is-dark h3 { color: #FFFFFF; }
+.tseo-mod-head.is-dark p { color: #B7CCE2; }
+
+.tseo-mod-code {
+  font-family: var(--t-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--t-gold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.tseo-mod-head h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--t-navy);
+  margin: 0 0 6px;
+  line-height: 1.28;
+}
+
+.tseo-mod-head p {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.45;
+}
+
+.tseo-mod-body {
+  padding: 22px 26px;
+}
+
+.tseo-check-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 24px;
+  margin: 0;
+}
+
+.tseo-check-cols li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  line-height: 1.44;
+}
+
+.tseo-check-cols li i {
+  color: var(--t-blue);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.tseo-mod-note {
+  margin: 12px 0 0;
+  padding: 9px 12px;
+  border-left: 3px solid var(--t-gold);
+  background: #FCF9F0;
+  font-size: 0.78rem;
+  color: #5C4B1F;
+  border-radius: 0 6px 6px 0;
+}
+
+/* 4. INTERACTIVE CRAWL-FLOW ARCHITECTURE */
+.tseo-crawl-flow {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.tseo-cnode {
+  position: relative;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 3px solid var(--t-cyan);
+  border-radius: 12px;
+  padding: 18px 14px;
+  text-align: center;
+  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.tseo-cnode:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.tseo-cnode.c-gold { border-top-color: var(--t-gold); }
+.tseo-cnode.c-green { border-top-color: var(--t-emerald); }
+.tseo-cnode.c-blue { border-top-color: #38BDF8; }
+
+.tseo-cnode i {
+  font-size: 1.45rem;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.tseo-cnode span {
+  display: block;
+  font-family: var(--t-mono);
+  font-size: 0.62rem;
+  color: #9CC7E6;
+  margin-bottom: 4px;
+}
+
+.tseo-cnode h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 6px;
+}
+
+.tseo-cnode p {
+  font-size: 0.75rem;
+  color: #BED3E8;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.tseo-diff-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.tseo-diff-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.tseo-diff-box code {
+  font-family: var(--t-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--t-gold);
+}
+
+.tseo-diff-box p {
+  font-size: 0.82rem;
+  color: #C7DBEE;
+  margin: 6px 0 0;
+  line-height: 1.48;
+}
+
+/* 5. CORE WEB VITALS */
+.tseo-cwv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.tseo-cwv-card {
+  background: #FFFFFF;
+  border: 1px solid var(--t-border);
+  border-radius: 16px;
+  padding: 26px 24px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(7, 17, 32, 0.05);
+}
+
+.tseo-cwv-gauge {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: conic-gradient(var(--t-emerald) 0% 82%, #E5EEF7 82% 100%);
+  display: grid;
+  place-items: center;
+}
+
+.tseo-cwv-gauge div {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tseo-cwv-gauge strong {
+  font-family: var(--t-mono);
+  font-size: 1.16rem;
+  font-weight: 800;
+  color: var(--t-navy);
+}
+
+.tseo-cwv-gauge span {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--t-emerald);
+}
+
+.tseo-cwv-card h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--t-navy);
+  margin: 0 0 6px;
+}
+
+.tseo-cwv-card p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.tseo-ref-note {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* 6. DEVELOPER BUG-TRACKER ISSUE TABLE */
+.tseo-tracker {
+  background: #FFFFFF;
+  border: 1px solid var(--t-border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(7, 17, 32, 0.05);
+}
+
+.tseo-tracker-head,
+.tseo-tracker-row {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr 1.2fr;
+  gap: 16px;
+  padding: 13px 20px;
+  align-items: start;
+  font-size: 0.84rem;
+}
+
+.tseo-tracker-head {
+  background: var(--t-navy);
+  color: #FFFFFF;
+  font-family: var(--t-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tseo-tracker-row {
+  border-top: 1px solid #E8F0F8;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.tseo-tracker-row strong {
+  color: var(--t-navy);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.tseo-tracker-row strong i {
+  color: var(--t-danger);
+  font-size: 0.8rem;
+}
+
+.tseo-tracker-row .is-fix {
+  color: #0B6F65;
+  font-weight: 600;
+}
+
+/* 7. TOOLS & TECHNOLOGIES STRIP */
+.tseo-tools-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.tseo-tool-pill {
+  padding: 11px 20px;
+  border-radius: 8px;
+  background: #FFFFFF;
+  border: 1px solid var(--t-border);
+  font-family: var(--t-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--t-navy);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.tseo-tool-pill:hover {
+  border-color: var(--t-blue);
+  transform: translateY(-2px);
+}
+
+/* 8. 6-STEP ENGINEERING WORKFLOW */
+.tseo-workflow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.tseo-wf-step {
+  background: #FFFFFF;
+  border: 1px solid var(--t-border);
+  border-left: 4px solid var(--t-blue);
+  border-radius: 10px;
+  padding: 20px 20px;
+}
+
+.tseo-wf-step code {
+  font-family: var(--t-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--t-gold);
+}
+
+.tseo-wf-step h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--t-navy);
+  margin: 6px 0 6px;
+}
+
+.tseo-wf-step p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* 9. TECHNICAL REPORT PREVIEW */
+.tseo-report-shell {
+  background: #0B192E;
+  border: 1px solid rgba(255, 161, 92, 0.24);
+  border-radius: 18px;
+  padding: 28px;
+  color: #FFFFFF;
+}
+
+.tseo-rep-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tseo-rep-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.tseo-rep-card span {
+  display: block;
+  font-size: 0.7rem;
+  color: #A8C4DF;
+  margin-bottom: 4px;
+}
+
+.tseo-rep-card strong {
+  font-family: var(--t-mono);
+  font-size: 1.32rem;
+  color: var(--t-cyan);
+}
+
+.tseo-rep-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tseo-rep-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.82rem;
+  color: #E2F0FC;
+}
+
+/* 10. PLATFORMS / WEBSITES WE SUPPORT */
+.tseo-plat-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tseo-plat-item {
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid var(--t-border);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--t-navy);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tseo-plat-item i {
+  color: var(--t-blue);
+  font-size: 1.12rem;
+}
+
+/* 11. WHY CHOOSE CLOUDBULL */
+.tseo-why-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.tseo-why-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  margin-top: 22px;
+}
+
+.tseo-why-list li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--t-navy);
+}
+
+.tseo-why-list i {
+  color: var(--t-gold);
+}
+
+/* 12. FAQ */
+.tseo-faq-wrap {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+/* 13. FINAL TECHNICAL CTA */
+.tseo-cta-final {
+  text-align: center;
+  padding: 68px 32px;
+  border-radius: 20px;
+  background-color: var(--t-navy);
+  background-image:
+    linear-gradient(rgba(255, 98, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 98, 0, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+  border: 1px solid rgba(212, 161, 58, 0.42);
+  color: #FFFFFF;
+}
+
+.tseo-cta-final h2 {
+  font-size: clamp(1.85rem, 3.3vw, 2.6rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 14px;
+}
+
+.tseo-cta-final p {
+  font-size: 1.04rem;
+  color: #C4D8ED;
+  max-width: 600px;
+  margin: 0 auto 28px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1120px) {
+  .tseo-crawl-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tseo-pillars-strip,
+  .tseo-diff-grid,
+  .tseo-rep-grid,
+  .tseo-plat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tseo-pillar-cell { border-bottom: 1px solid var(--t-border); }
+  .tseo-workflow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 991px) {
+  .tseo-hero { padding: 126px 0 68px; }
+  .tseo-sec { padding: 66px 0; }
+  .tseo-hero-grid,
+  .tseo-intro-row,
+  .tseo-why-split,
+  .tseo-mod {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .tseo-mod { gap: 0; }
+  .tseo-mod-head { border-right: none; border-bottom: 1px solid var(--t-border); }
+  .tseo-tracker-head { display: none; }
+  .tseo-tracker-row { grid-template-columns: 1fr; gap: 6px; }
+}
+
+@media (max-width: 767px) {
+  .tseo-arch-map,
+  .tseo-pillars-strip,
+  .tseo-check-cols,
+  .tseo-crawl-flow,
+  .tseo-diff-grid,
+  .tseo-cwv-grid,
+  .tseo-workflow,
+  .tseo-rep-grid,
+  .tseo-rep-list,
+  .tseo-plat-strip,
+  .tseo-why-list {
+    grid-template-columns: 1fr;
+  }
+
+  .tseo-hero-btns .cb-btn { width: 100%; }
+  .tseo-cta-final { padding: 48px 20px; }
+}

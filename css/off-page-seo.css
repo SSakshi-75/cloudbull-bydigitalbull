@@ -1,0 +1,717 @@
+/* ==========================================================================
+   CLOUD BULL BY DIGITAL BULL - OFF-PAGE SEO SERVICE PAGE
+   Backlink Network & Digital Authority Visual Theme
+   Deep navy (#0B1A30), crisp white, light grey (#F5F6F8),
+   CloudBull gold (#C9972E) & subtle emerald (#0D9488) trust accents.
+   Scoped with .opseo-* prefix so no other page is affected.
+   ========================================================================== */
+
+:root {
+  --op-navy: #0B1A30;
+  --op-navy-2: #12294A;
+  --op-gold: #C9972E;
+  --op-gold-soft: rgba(201, 151, 46, 0.14);
+  --op-emerald: #0D9488;
+  --op-emerald-soft: rgba(13, 148, 136, 0.12);
+  --op-danger: #DC4A4A;
+  --op-grey: #F5F6F8;
+  --op-border: #E0E4EA;
+}
+
+/* Scroll Reveal */
+.opseo-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.opseo-reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .opseo-reveal { opacity: 1; transform: none; transition: none; }
+}
+
+.opseo-sec {
+  padding: 86px 0;
+  background: #FFFFFF;
+}
+
+.opseo-sec-grey {
+  background: var(--op-grey);
+  border-top: 1px solid #E8EBF0;
+  border-bottom: 1px solid #E8EBF0;
+}
+
+.opseo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--op-gold);
+  margin-bottom: 12px;
+}
+
+.opseo-head {
+  max-width: 720px;
+  margin-bottom: 44px;
+}
+
+.opseo-head.is-center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.opseo-h2 {
+  font-size: clamp(1.85rem, 3.1vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.18;
+  color: var(--op-navy);
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+
+.opseo-lead {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  line-height: 1.66;
+  margin: 0;
+}
+
+/* 1. HERO - AUTHORITY + BACKLINK NETWORK CONSTELLATION */
+.opseo-hero {
+  position: relative;
+  padding: 146px 0 86px;
+  background:
+    radial-gradient(circle at 82% 38%, rgba(201, 151, 46, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 20% 82%, rgba(13, 148, 136, 0.08) 0%, transparent 38%),
+    linear-gradient(180deg, #F5F6F8 0%, #FFFFFF 100%);
+  border-bottom: 1px solid #E5E9F0;
+  overflow: hidden;
+}
+
+.opseo-hero-grid {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.opseo-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--op-gold-soft);
+  border: 1px solid rgba(201, 151, 46, 0.35);
+  color: #8E6714;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.opseo-hero-h1 {
+  font-size: clamp(2.2rem, 4.1vw, 3.45rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--op-navy);
+  margin: 0 0 18px;
+  letter-spacing: -0.025em;
+}
+
+.opseo-hero-h1 span {
+  color: var(--op-gold);
+}
+
+.opseo-hero-desc {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.68;
+  max-width: 520px;
+  margin: 0 0 28px;
+}
+
+.opseo-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.opseo-btn-navy {
+  background: var(--op-navy);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(11, 26, 48, 0.2);
+}
+
+.opseo-btn-navy:hover {
+  background: var(--op-gold);
+  color: var(--op-navy);
+  transform: translateY(-2px);
+}
+
+.opseo-btn-outline {
+  background: #FFFFFF;
+  color: var(--op-navy);
+  border-color: #CBD3DF;
+}
+
+.opseo-btn-outline:hover {
+  border-color: var(--op-navy);
+  color: var(--op-navy);
+}
+
+/* Backlink Network Constellation Illustration */
+.opseo-network {
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+  aspect-ratio: 1 / 0.88;
+  margin: 0 auto;
+  background: radial-gradient(circle at center, #FFFFFF 0%, #F2F5F9 100%);
+  border: 1px solid #DCE2EA;
+  border-radius: 26px;
+  box-shadow: 0 24px 52px rgba(11, 26, 48, 0.09);
+  overflow: hidden;
+}
+
+.opseo-net-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.opseo-hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 126px;
+  height: 126px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--op-navy) 0%, #193A68 100%);
+  border: 4px solid var(--op-gold);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 3;
+  box-shadow: 0 0 0 12px rgba(201, 151, 46, 0.12), 0 16px 32px rgba(11, 26, 48, 0.28);
+}
+
+.opseo-hub i {
+  font-size: 1.55rem;
+  color: #F4CE72;
+  margin-bottom: 4px;
+}
+
+.opseo-hub strong {
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.opseo-hub small {
+  font-size: 0.6rem;
+  color: #BFD4EC;
+}
+
+.opseo-sat {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #D5DCE6;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--op-navy);
+  box-shadow: 0 8px 20px rgba(11, 26, 48, 0.08);
+  white-space: nowrap;
+}
+
+.opseo-sat i { color: var(--op-emerald); font-size: 0.86rem; }
+.opseo-sat.is-gold i { color: var(--op-gold); }
+
+.opseo-sat.p1 { top: 8%; left: 50%; transform: translateX(-50%); }
+.opseo-sat.p2 { top: 26%; right: 4%; }
+.opseo-sat.p3 { bottom: 24%; right: 4%; }
+.opseo-sat.p4 { bottom: 7%; left: 50%; transform: translateX(-50%); }
+.opseo-sat.p5 { bottom: 24%; left: 4%; }
+.opseo-sat.p6 { top: 26%; left: 4%; }
+
+/* 2. INTRODUCTION - 5 AUTHORITY PILLARS */
+.opseo-intro-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.opseo-pill-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.opseo-auth-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: var(--op-grey);
+  border: 1px solid var(--op-border);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--op-navy);
+}
+
+.opseo-auth-chip i { color: var(--op-gold); font-size: 1.05rem; }
+
+/* 3. 10 OFF-PAGE SEO SERVICES (STRUCTURED 2-COLUMN EDITORIAL ROWS) */
+.opseo-srv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+}
+
+.opseo-srv-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #FFFFFF;
+  border: 1px solid var(--op-border);
+  border-radius: 14px;
+  padding: 20px 22px;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.opseo-srv-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--op-gold);
+  box-shadow: 0 12px 26px rgba(11, 26, 48, 0.06);
+}
+
+.opseo-srv-num {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--op-navy);
+  color: #F4CE72;
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.opseo-srv-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--op-navy);
+  margin: 0 0 4px;
+}
+
+.opseo-srv-card p {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* 4. QUALITY VS LOW-QUALITY COMPARISON */
+.opseo-comp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.opseo-comp-card {
+  border-radius: 18px;
+  padding: 28px;
+  border: 1px solid var(--op-border);
+  background: #FFFFFF;
+}
+
+.opseo-comp-card.is-good {
+  border-top: 4px solid var(--op-emerald);
+  box-shadow: 0 16px 34px rgba(13, 148, 136, 0.09);
+}
+
+.opseo-comp-card.is-bad {
+  border-top: 4px solid var(--op-danger);
+  background: #FCFDFE;
+}
+
+.opseo-comp-card h3 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--op-navy);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.opseo-comp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.opseo-comp-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--op-navy);
+}
+
+.opseo-comp-card.is-good li i { color: var(--op-emerald); }
+.opseo-comp-card.is-bad li i { color: var(--op-danger); }
+
+.opseo-comp-note {
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--op-navy);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* 5. BACKLINK PROFILE VISUALIZATION */
+.opseo-dash {
+  background: var(--op-navy);
+  border: 1px solid rgba(201, 151, 46, 0.35);
+  border-radius: 22px;
+  padding: 34px;
+  color: #FFFFFF;
+  box-shadow: 0 24px 54px rgba(11, 26, 48, 0.18);
+}
+
+.opseo-dash-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.opseo-dkpi {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.opseo-dkpi span {
+  display: block;
+  font-size: 0.72rem;
+  color: #B4CBE3;
+  margin-bottom: 4px;
+}
+
+.opseo-dkpi strong {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.opseo-dkpi em {
+  display: block;
+  font-style: normal;
+  font-size: 0.68rem;
+  color: #5EEAD4;
+  margin-top: 2px;
+}
+
+.opseo-dash-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.opseo-dpanel {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.opseo-dpanel h4 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 14px;
+}
+
+.opseo-seg-bar {
+  display: flex;
+  height: 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.opseo-seg-follow { width: 72%; background: var(--op-emerald); }
+.opseo-seg-nofollow { width: 28%; background: var(--op-gold); }
+
+.opseo-seg-legend {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  color: #CFE2F5;
+}
+
+.opseo-bar-row {
+  margin-bottom: 11px;
+}
+
+.opseo-bar-row:last-child { margin-bottom: 0; }
+
+.opseo-bar-row span {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  color: #D5E5F6;
+  margin-bottom: 4px;
+}
+
+.opseo-bar-track {
+  height: 7px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.opseo-bar-track i {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--op-emerald), #5EEAD4);
+}
+
+.opseo-bar-track i.is-gold {
+  background: linear-gradient(90deg, var(--op-gold), #F4CE72);
+}
+
+.opseo-dash-note {
+  margin: 20px 0 0;
+  text-align: center;
+  font-size: 0.76rem;
+  color: #AFC6DE;
+}
+
+/* 6. 6-STEP PROCESS TIMELINE */
+.opseo-process {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+  position: relative;
+}
+
+.opseo-process::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: 6%;
+  right: 6%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--op-navy), var(--op-gold), var(--op-emerald));
+}
+
+.opseo-pstep {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.opseo-pdot {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 2px solid var(--op-gold);
+  color: var(--op-navy);
+  font-size: 0.86rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 18px rgba(11, 26, 48, 0.08);
+}
+
+.opseo-pstep h3 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--op-navy);
+  margin: 0;
+  line-height: 1.35;
+}
+
+/* 7. BENEFITS & INDUSTRIES */
+.opseo-ben-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.opseo-ben-item {
+  padding: 20px 22px;
+  background: #FFFFFF;
+  border: 1px solid var(--op-border);
+  border-left: 3px solid var(--op-emerald);
+  border-radius: 12px;
+}
+
+.opseo-ben-item h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--op-navy);
+  margin: 0 0 4px;
+}
+
+.opseo-ben-item p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.opseo-ind-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.opseo-ind-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--op-grey);
+  border: 1px solid var(--op-border);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--op-navy);
+}
+
+.opseo-ind-card i { color: var(--op-gold); font-size: 1.2rem; }
+
+/* 8. WHY CLOUDBULL */
+.opseo-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px 30px;
+}
+
+.opseo-why-box {
+  padding-top: 16px;
+  border-top: 2px solid var(--op-gold);
+}
+
+.opseo-why-box h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--op-navy);
+  margin: 0 0 6px;
+}
+
+.opseo-why-box p {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* 9. FAQ */
+.opseo-faq-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* 10. FINAL CTA */
+.opseo-cta {
+  text-align: center;
+  padding: 68px 32px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--op-navy) 0%, #15315A 100%);
+  border: 1px solid rgba(201, 151, 46, 0.45);
+  color: #FFFFFF;
+}
+
+.opseo-cta h2 {
+  font-size: clamp(1.85rem, 3.3vw, 2.6rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 14px;
+}
+
+.opseo-cta p {
+  font-size: 1.04rem;
+  color: #C8DCF1;
+  max-width: 580px;
+  margin: 0 auto 28px;
+}
+
+.opseo-btn-gold {
+  background: var(--op-gold);
+  color: var(--op-navy);
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(201, 151, 46, 0.3);
+}
+
+.opseo-btn-gold:hover {
+  background: #E2B34E;
+  color: var(--op-navy);
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1120px) {
+  .opseo-dash-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .opseo-process { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .opseo-process::before { display: none; }
+  .opseo-ind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 991px) {
+  .opseo-hero { padding: 126px 0 68px; }
+  .opseo-sec { padding: 66px 0; }
+  .opseo-hero-grid,
+  .opseo-intro-grid,
+  .opseo-srv-grid,
+  .opseo-comp-grid,
+  .opseo-dash-cols,
+  .opseo-ben-grid,
+  .opseo-why-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .opseo-process,
+  .opseo-ind-grid,
+  .opseo-dash-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .opseo-network { aspect-ratio: 1 / 1.02; }
+  .opseo-hub { width: 100px; height: 100px; }
+  .opseo-sat { font-size: 0.62rem; padding: 5px 9px; }
+  .opseo-btns .cb-btn { width: 100%; }
+  .opseo-dash { padding: 24px 18px; }
+  .opseo-cta { padding: 48px 22px; }
+}

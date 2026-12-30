@@ -1,237 +1,119 @@
-<%@ Page Title="About Us | Nisha Welfare Society" Language="C#" MasterPageFile="~/MasterPage.master"
-    AutoEventWireup="true" CodeFile="About.aspx.cs" Inherits="About" %>
+<%@ Page Title="About Us | Cloud Bull by Digital Bull" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="About.aspx.cs" Inherits="AboutPage" %>
 
 <asp:Content ID="HeadContent" ContentPlaceHolderID="head" runat="server">
-    <meta name="description" content="Learn about Nisha Welfare Society (Prayas Nasha Mukti Kendra), our mission, core features, 24/7 medical and counseling care, and commitment to holistic recovery in Gorakhpur." />
+    <meta name="description" content="Learn about Cloud Bull by Digital Bull — our mission, vision, approach, and commitment to smart business software and result-driven SEO services." />
 </asp:Content>
 
 <asp:Content ID="BodyContent" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-
-    <!-- =========================================================================
-         1. CLEAN PAGE HERO BANNER
-         ========================================================================= -->
-    <section class="page-hero-section text-center">
-        <div class="container position-relative" style="z-index: 2;">
-            <div class="badge-nisha-pill white-tag">About Nisha Welfare Society</div>
-            <h1>About Us</h1>
-            <p class="mx-auto" style="max-width: 700px;">
-                A safe, respectful, and supportive environment dedicated to de-addiction awareness, compassionate care, and lasting recovery in Gorakhpur.
+    <section class="cb-page-hero">
+        <div class="cb-container">
+            <nav class="cb-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.aspx">Home</a> <span>/</span> <span>About Us</span>
+            </nav>
+            <div class="cb-badge"><i class="bi bi-building-check"></i> About Cloud Bull</div>
+            <h1 class="cb-page-hero-title">Technology That Moves Your <span class="cb-title-accent">Business Forward</span></h1>
+            <p class="cb-page-hero-desc">
+                Cloud Bull by Digital Bull builds practical, scalable business management software and search engine optimization strategies for ambitious organizations.
             </p>
-            <div class="breadcrumb-nisha justify-content-center">
-                <a href="index.aspx"><i class="bi bi-house-door-fill me-1"></i>Home</a>
-                <i class="bi bi-chevron-right text-white-50"></i>
-                <span>About Us</span>
-            </div>
         </div>
     </section>
 
-    <!-- =========================================================================
-         2. WELCOME & LEADERSHIP SECTION (OWNER PHOTO + 3 CARE HIGHLIGHTS)
-         ========================================================================= -->
-    <section class="section-padding bg-white">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <!-- Left: Owner / Center Leadership Photo -->
-                <div class="col-lg-5 animate-fade-up">
-                    <div class="position-relative">
-                        <img src="images/about-1.jpg" alt="Leadership at Nisha Welfare Society"
-                            class="rounded-4 shadow-lg w-100 object-fit-cover about-owner-img" />
-                        <div class="position-absolute bottom-0 start-0 m-3 bg-white px-3 py-2 rounded-3 shadow-sm border d-inline-flex align-items-center gap-2">
-                            <i class="bi bi-heart-fill text-danger fs-5"></i>
-                            <span class="fw-bold small text-dark">Leadership &amp; Service</span>
-                        </div>
-                    </div>
+    <section class="cb-section">
+        <div class="cb-container">
+            <div class="cb-intro-split">
+                <div>
+                    <div class="cb-badge">Who We Are</div>
+                    <h2 class="cb-title">Built for Modern Operations &amp; <span class="cb-title-accent">Digital Visibility</span></h2>
+                    <p>
+                        Businesses today face two connected challenges: managing daily internal operations efficiently and standing out online where customers search. Cloud Bull by Digital Bull bridges both needs under one roof.
+                    </p>
+                    <p>
+                        From schools, hotels, restaurants, and hospitals to jewellery showrooms and growing e-commerce brands, we design software that simplifies billing, inventory, and reporting while pairing it with ethical, long-term SEO.
+                    </p>
                 </div>
-
-                <!-- Right: Organization Story + 3 Mini Cards + Helpline -->
-                <div class="col-lg-7 animate-fade-up delay-1">
-                    <div class="badge-nisha-pill">About Us</div>
-                    <h2 class="section-title mb-3">
-                        Welcome to Nisha Welfare Society &mdash; <span class="text-success">Rehabilitation &amp; Recovery Support</span>
-                    </h2>
-                    <p class="text-muted mb-3">
-                        <strong>Nisha Welfare Society</strong> works with dedication to provide a comfortable, secure, and welcoming atmosphere for individuals overcoming substance addiction in Gorakhpur. With 24&times;7 nursing staff, experienced doctors, and compassionate counselors, we treat every resident with dignity and scientific, non-abusive care.
-                    </p>
-                    <p class="text-muted mb-4">
-                        Our focus is to address the physical, mental, and emotional aspects of recovery &mdash; helping individuals build healthy routines, restore family trust, and move forward towards a responsible, addiction-free life.
-                    </p>
-
-                    <!-- 3 Mini Feature Cards -->
-                    <div class="row g-3 mb-4">
-                        <div class="col-md-4 col-sm-6">
-                            <div class="p-3 bg-cream rounded-3 border h-100">
-                                <div class="feature-icon-box mb-2" style="width: 42px; height: 42px; font-size: 1.15rem;">
-                                    <i class="bi bi-heart-pulse-fill"></i>
-                                </div>
-                                <h6 class="fw-bold mb-1">Detoxification</h6>
-                                <p class="small text-muted mb-0">Safe medical detox under 24/7 observation.</p>
-                            </div>
+                <div class="cb-visual-panel">
+                    <div class="cb-grid cb-grid-2">
+                        <div class="cb-card" style="padding:20px;">
+                            <div class="cb-icon-box"><i class="bi bi-bullseye"></i></div>
+                            <h3 class="cb-card-title">Our Mission</h3>
+                            <p class="cb-card-text" style="margin-bottom:0;">Deliver intuitive software and transparent SEO that create measurable value.</p>
                         </div>
-                        <div class="col-md-4 col-sm-6">
-                            <div class="p-3 bg-cream rounded-3 border h-100">
-                                <div class="feature-icon-box mb-2" style="width: 42px; height: 42px; font-size: 1.15rem;">
-                                    <i class="bi bi-chat-heart-fill"></i>
-                                </div>
-                                <h6 class="fw-bold mb-1">Counseling &amp; Therapy</h6>
-                                <p class="small text-muted mb-0">Personalized mental &amp; behavioral guidance.</p>
-                            </div>
+                        <div class="cb-card" style="padding:20px;">
+                            <div class="cb-icon-box"><i class="bi bi-eye-fill"></i></div>
+                            <h3 class="cb-card-title">Our Vision</h3>
+                            <p class="cb-card-text" style="margin-bottom:0;">Empower businesses of every scale with reliable digital infrastructure.</p>
                         </div>
-                        <div class="col-md-4 col-sm-12">
-                            <div class="p-3 bg-cream rounded-3 border h-100">
-                                <div class="feature-icon-box mb-2" style="width: 42px; height: 42px; font-size: 1.15rem;">
-                                    <i class="bi bi-shield-check"></i>
-                                </div>
-                                <h6 class="fw-bold mb-1">Recovery Programs</h6>
-                                <p class="small text-muted mb-0">Holistic routines &amp; sustained aftercare.</p>
-                            </div>
+                        <div class="cb-card" style="padding:20px;">
+                            <div class="cb-icon-box"><i class="bi bi-diagram-3-fill"></i></div>
+                            <h3 class="cb-card-title">Our Approach</h3>
+                            <p class="cb-card-text" style="margin-bottom:0;">Listen first, plan clearly, build cleanly, and support continuously.</p>
                         </div>
-                    </div>
-
-                    <!-- Trust Checkpoints -->
-                    <div class="d-flex flex-wrap gap-3 small fw-semibold text-dark mb-4">
-                        <span><i class="bi bi-check-circle-fill text-primary me-1"></i> Scientific &amp; Respectful Care</span>
-                        <span><i class="bi bi-check-circle-fill text-primary me-1"></i> 24/7 Doctors &amp; Nursing Staff</span>
-                        <span><i class="bi bi-check-circle-fill text-primary me-1"></i> Family-Centered Support</span>
-                    </div>
-
-                    <!-- Action Buttons -->
-                    <div class="d-flex flex-wrap gap-3">
-                        <a href="Approach.aspx" class="btn-nisha-primary">
-                            <span>Our Approach</span>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                        <a href="tel:+919795952203" class="btn-nisha-outline">
-                            <i class="bi bi-telephone-fill"></i>
-                            <span>Helpline: +91-9795952203</span>
-                        </a>
+                        <div class="cb-card" style="padding:20px;">
+                            <div class="cb-icon-box"><i class="bi bi-shield-check"></i></div>
+                            <h3 class="cb-card-title">Our Values</h3>
+                            <p class="cb-card-text" style="margin-bottom:0;">Honesty, usability, performance, and long-term client trust.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- =========================================================================
-         3. CORE FEATURES — 5-CARD ROW
-         ========================================================================= -->
-    <section class="section-padding bg-cream border-top border-bottom">
-        <div class="container">
-            <div class="section-header text-center animate-fade-up">
-                <div class="badge-nisha-pill">Core Features</div>
-                <h2 class="section-title">Comprehensive Care for a New Beginning</h2>
-                <p class="section-subtitle">
-                    Structured, compassionate support addressing physical healing, emotional clarity, and family involvement.
-                </p>
+    <section class="cb-section cb-section-alt">
+        <div class="cb-container">
+            <div class="cb-section-head">
+                <div class="cb-badge">Explore Solutions</div>
+                <h2 class="cb-title">Related <span class="cb-title-accent">Services</span></h2>
             </div>
-
-            <div class="process-5-grid">
-                <div class="process-step-card animate-fade-up">
-                    <div class="process-step-num"><i class="bi bi-shield-check"></i></div>
-                    <h6 class="fw-bold mb-2">Inpatient Treatment</h6>
-                    <p class="small text-muted mb-0">
-                        Individuals receive 24/7 care in a safe, structured environment, away from negative influences and triggers.
-                    </p>
+            <div class="cb-grid cb-grid-3">
+                <div class="cb-card">
+                    <div class="cb-icon-box"><i class="bi bi-grid-fill"></i></div>
+                    <h3 class="cb-card-title">Business Software</h3>
+                    <p class="cb-card-text">Industry-ready ERP, billing, and custom web applications.</p>
+                    <div class="cb-card-footer"><a href="Software.aspx" class="cb-btn cb-btn-outline cb-btn-sm">Explore Software <i class="bi bi-arrow-right"></i></a></div>
                 </div>
-
-                <div class="process-step-card animate-fade-up delay-1">
-                    <div class="process-step-num"><i class="bi bi-heart-pulse"></i></div>
-                    <h6 class="fw-bold mb-2">Detoxification</h6>
-                    <p class="small text-muted mb-0">
-                        Medically supervised care as the first step in recovery to help individuals safely manage withdrawal from alcohol and drugs.
-                    </p>
+                <div class="cb-card">
+                    <div class="cb-icon-box"><i class="bi bi-graph-up-arrow"></i></div>
+                    <h3 class="cb-card-title">SEO Services</h3>
+                    <p class="cb-card-text">Technical, On-Page, Local, and Content SEO for organic growth.</p>
+                    <div class="cb-card-footer"><a href="SEO-Services.aspx" class="cb-btn cb-btn-outline cb-btn-sm">Explore SEO <i class="bi bi-arrow-right"></i></a></div>
                 </div>
-
-                <div class="process-step-card animate-fade-up delay-2">
-                    <div class="process-step-num"><i class="bi bi-chat-dots"></i></div>
-                    <h6 class="fw-bold mb-2">Counseling &amp; Therapy</h6>
-                    <p class="small text-muted mb-0">
-                        One-on-one and group counseling to explore root causes of addiction and develop healthy coping strategies.
-                    </p>
-                </div>
-
-                <div class="process-step-card animate-fade-up delay-3">
-                    <div class="process-step-num"><i class="bi bi-sun"></i></div>
-                    <h6 class="fw-bold mb-2">Holistic Therapies</h6>
-                    <p class="small text-muted mb-0">
-                        Yoga, meditation, and mindfulness routines to promote physical strength, mental calm, and emotional balance.
-                    </p>
-                </div>
-
-                <div class="process-step-card animate-fade-up delay-4">
-                    <div class="process-step-num"><i class="bi bi-people"></i></div>
-                    <h6 class="fw-bold mb-2">Family Support</h6>
-                    <p class="small text-muted mb-0">
-                        Actively involving families in the recovery process through regular family counseling, awareness, and guidance.
-                    </p>
+                <div class="cb-card">
+                    <div class="cb-icon-box"><i class="bi bi-buildings"></i></div>
+                    <h3 class="cb-card-title">Industries We Serve</h3>
+                    <p class="cb-card-text">Tailored solutions across education, healthcare, retail, and more.</p>
+                    <div class="cb-card-footer"><a href="Industries.aspx" class="cb-btn cb-btn-outline cb-btn-sm">View Industries <i class="bi bi-arrow-right"></i></a></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- =========================================================================
-         4. MISSION, COMFORT & CARE, AND COMMITMENT TO HOLISTIC RECOVERY
-         ========================================================================= -->
-    <section class="section-padding bg-white">
-        <div class="container" style="max-width: 960px;">
-            <div class="d-flex flex-column gap-4">
-                <!-- Mission -->
-                <div class="d-flex align-items-start gap-4 pb-4 border-bottom animate-fade-up">
-                    <div class="drives-pillar-icon flex-shrink-0 rounded-circle">
-                        <i class="bi bi-bullseye"></i>
-                    </div>
-                    <div class="border-start border-3 border-primary ps-3">
-                        <h5 class="fw-bold text-uppercase mb-2" style="letter-spacing: 0.04em; color: #013257;">Mission</h5>
-                        <p class="text-muted mb-0">
-                            The primary mission of Nisha Welfare Society is to create awareness about the harmful effects of substance abuse and guide individuals through their recovery journey with compassionate, comprehensive care &mdash; helping them build a healthier, disciplined, and addiction-free lifestyle.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Focus on Comfort and Care -->
-                <div class="d-flex align-items-start gap-4 pb-4 border-bottom animate-fade-up delay-1">
-                    <div class="drives-pillar-icon flex-shrink-0 rounded-circle">
-                        <i class="bi bi-person-heart"></i>
-                    </div>
-                    <div class="border-start border-3 border-primary ps-3">
-                        <h5 class="fw-bold text-uppercase mb-2" style="letter-spacing: 0.04em; color: #013257;">Focus on Comfort &amp; Care</h5>
-                        <p class="text-muted mb-0">
-                            We ensure a clean, comfortable, and welcoming environment for residents, offering hygienic facilities, nutritious balanced meals, and respectful care from trained medical and counseling staff &mdash; because a peaceful, supportive space is essential for healing.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Commitment to Holistic Recovery -->
-                <div class="d-flex align-items-start gap-4 animate-fade-up delay-2">
-                    <div class="drives-pillar-icon flex-shrink-0 rounded-circle">
-                        <i class="bi bi-peace"></i>
-                    </div>
-                    <div class="border-start border-3 border-primary ps-3">
-                        <h5 class="fw-bold text-uppercase mb-2" style="letter-spacing: 0.04em; color: #013257;">Commitment to Holistic Recovery</h5>
-                        <p class="text-muted mb-0">
-                            We go beyond addressing only the physical side of addiction by incorporating mental health care, emotional encouragement, yoga, and meditation. Nisha Welfare Society is dedicated to helping individuals and their families move toward a life of hope, dignity, and lasting recovery.
-                        </p>
-                    </div>
-                </div>
+    <section class="cb-section">
+        <div class="cb-container">
+            <div class="cb-section-head">
+                <div class="cb-badge">FAQs</div>
+                <h2 class="cb-title">Questions About <span class="cb-title-accent">Cloud Bull</span></h2>
             </div>
-
-            <!-- Compact Soft-Blue Bottom Strip (Together Towards a Healthier Life) -->
-            <div class="mt-5 p-4 rounded-4 border d-flex flex-wrap align-items-center justify-content-between gap-3 animate-fade-up"
-                 style="background: linear-gradient(135deg, #EAF4FC 0%, #DFF0FA 100%); border-color: rgba(3, 105, 177, 0.18) !important;">
-                <div class="d-flex align-items-center gap-3">
-                    <div class="rounded-circle bg-white shadow-sm d-flex align-items-center justify-content-center"
-                         style="width: 44px; height: 44px; color: #0369B1;">
-                        <i class="bi bi-flower1 fs-5"></i>
-                    </div>
-                    <div>
-                        <h5 class="fw-bold mb-0" style="color: #013257;">Together Towards a Healthier Life</h5>
-                        <small class="text-primary fw-semibold">Hope &bull; Healing &bull; Recovery</small>
-                    </div>
-                </div>
-                <a href="Contact.aspx" class="btn-nisha-primary">
-                    <span>Contact Us</span>
-                    <i class="bi bi-arrow-right"></i>
-                </a>
+            <div class="cb-faq-list" style="max-width:860px;margin:0 auto;">
+                <details class="cb-faq-item" open>
+                    <summary>What does Cloud Bull by Digital Bull specialize in?</summary>
+                    <div class="cb-faq-answer">We specialize in industry-specific business management software, custom web applications, and ethical search engine optimization (SEO) services.</div>
+                </details>
+                <details class="cb-faq-item">
+                    <summary>Do you work with small and medium businesses?</summary>
+                    <div class="cb-faq-answer">Yes. Our software and SEO packages are designed to scale cleanly for startups, SMBs, and multi-branch enterprises.</div>
+                </details>
             </div>
         </div>
     </section>
 
+    <section class="cb-section cb-section-alt">
+        <div class="cb-container">
+            <div class="cb-cta-banner">
+                <h2 class="cb-title">Ready to Transform <span class="cb-title-accent">Your Business?</span></h2>
+                <p class="cb-subtitle" style="max-width:620px;margin:0 auto 24px;">Connect with our team to discuss your software or SEO goals.</p>
+                <a href="Contact.aspx" class="cb-btn cb-btn-primary">Get Free Consultation <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
 </asp:Content>

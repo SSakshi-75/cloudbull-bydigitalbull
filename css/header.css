@@ -1,0 +1,230 @@
+/* ==========================================================================
+   CLOUD BULL BY DIGITAL BULL - LIGHT HEADER & NAVIGATION
+   ========================================================================== */
+
+.cb-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 2px 0;
+  background: rgba(255, 255, 255, 0.98);
+  border-bottom: 1px solid transparent;
+  box-shadow: none;
+  transition: padding 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.cb-header.cb-header-hero:not(.scrolled) {
+  background: transparent;
+  padding: 6px 0;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+
+.cb-header.cb-header-solid:not(.scrolled) {
+  background: rgba(255, 255, 255, 0.98);
+  padding: 2px 0;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-logo-link {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 7px;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(11, 18, 32, 0.14);
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-logo-img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  border-radius: 50%;
+  object-fit: contain;
+  filter: contrast(1.06) saturate(1.08);
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-nav-link {
+  color: #FFFFFF;
+  text-shadow: 0 1px 6px rgba(11, 18, 32, 0.22);
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-nav-link:hover,
+.cb-header.cb-header-hero:not(.scrolled) .cb-nav-link.active {
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-header-cta .cb-btn {
+  background: transparent;
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: none;
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-header-cta .cb-btn:hover {
+  background: #FFFFFF;
+  color: #FF6200;
+}
+
+.cb-header.cb-header-hero:not(.scrolled) .cb-mobile-toggle {
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.cb-header.scrolled {
+  background: rgba(255, 255, 255, 0.98);
+  padding: 2px 0;
+  border-bottom: 1px solid rgba(232, 84, 0, 0.28);
+  box-shadow: 0 8px 24px rgba(11, 18, 32, 0.1);
+}
+
+.cb-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Official Logo (No Shadow, Larger Size) */
+.cb-logo-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.cb-logo-img {
+  height: 104px;
+  width: auto;
+  max-width: 340px;
+  object-fit: contain;
+  border-radius: 10px;
+  filter: contrast(1.06) saturate(1.08) drop-shadow(0 2px 8px rgba(232, 84, 0, 0.2));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.cb-logo-link:hover .cb-logo-img {
+  transform: scale(1.04);
+  filter: contrast(1.08) saturate(1.12) drop-shadow(0 4px 12px rgba(255, 98, 0, 0.32));
+}
+
+/* Desktop Navigation */
+.cb-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cb-nav-item {
+  position: relative;
+}
+
+.cb-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 13px;
+  font-size: 0.91rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.cb-nav-link:hover,
+.cb-nav-link.active {
+  color: var(--electric-blue);
+  background: rgba(232, 84, 0, 0.1);
+}
+
+.cb-nav-link i.bi-chevron-down {
+  font-size: 0.7rem;
+  transition: transform 0.25s ease;
+}
+
+/* Dropdown Menu */
+.cb-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 270px;
+  background: #FFFFFF;
+  border: 1px solid rgba(232, 84, 0, 0.24);
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 18px 42px rgba(11, 18, 32, 0.14);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+  z-index: 1050;
+}
+
+.cb-nav-item.has-dropdown:hover>.cb-dropdown-menu,
+.cb-nav-item.has-dropdown:focus-within>.cb-dropdown-menu,
+.cb-nav-item.has-dropdown.open>.cb-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.cb-nav-item.has-dropdown:hover>.cb-nav-link i.bi-chevron-down,
+.cb-nav-item.has-dropdown.open>.cb-nav-link i.bi-chevron-down {
+  transform: rotate(180deg);
+}
+
+.cb-dropdown-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  font-size: 0.89rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.cb-dropdown-link i {
+  color: var(--electric-blue);
+  font-size: 0.95rem;
+}
+
+.cb-dropdown-link:hover,
+.cb-dropdown-link.active {
+  background: rgba(232, 84, 0, 0.1);
+  color: var(--text-primary);
+  padding-left: 16px;
+}
+
+.cb-header-cta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.cb-mobile-toggle {
+  display: none;
+  background: #FFFFFF;
+  border: 1px solid var(--border-glow);
+  color: var(--text-primary);
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.cb-mobile-toggle:hover {
+  border-color: var(--electric-blue);
+  color: var(--electric-blue);
+}

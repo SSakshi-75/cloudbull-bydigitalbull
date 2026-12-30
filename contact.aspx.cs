@@ -1,10 +1,7 @@
 using System;
 using System.Web.UI;
 
-public partial class Contact : Page
+public partial class ContactPage : Page
 {
-    protected void Page_Load(object sender, EventArgs e)
-    {
-
-    }
+    protected void Page_Load(object sender, EventArgs e) { }
 }
